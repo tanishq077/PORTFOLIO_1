@@ -1,0 +1,496 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tanishq Girare | The Developer Times</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=UnifrakturMaguntia&family=IM+Fell+English:ital@0;1&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300;1,8..60,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Top utility bar -->
+  <div class="top-bar">
+    <span class="top-bar-left">Vol. MMXXV &nbsp;·&nbsp; No. 1</span>
+    <span class="top-bar-center">Est. 2021 &nbsp;·&nbsp; B.Tech Computer Science &amp; Engineering</span>
+    <span class="top-bar-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-moon" id="themeIcon"></i> <span id="themeLabel">Night Ed.</span>
+      </button>
+    </span>
+  </div>
+
+  <!-- ═══ MASTHEAD ═══ -->
+  <header class="masthead" id="hero">
+    <div class="masthead-rule-top"></div>
+    <div class="masthead-inner">
+      <div class="masthead-meta-left">
+        <p class="meta-line"><a href="https://github.com/tanishq077" target="_blank" class="meta-link"><i class="fab fa-github"></i> tanishq077</a></p>
+        <p class="meta-line"><a href="https://www.linkedin.com/in/tanishq-girare/" target="_blank" class="meta-link"><i class="fab fa-linkedin"></i> tanishq-girare</a></p>
+        <p class="meta-line"><a href="mailto:tanishqgirare@gmail.com" class="meta-link"><i class="fas fa-envelope"></i> tanishqgirare@gmail.com</a></p>
+      </div>
+      <div class="masthead-title-block">
+        <div class="paper-name">The Developer Times</div>
+        <div class="masthead-sub">Reporting on Code, Intelligence &amp; Innovation</div>
+      </div>
+      <div class="masthead-meta-right">
+        <p class="meta-line" style="justify-content:flex-end"><span id="paperDate"></span></p>
+        <p class="meta-line" style="justify-content:flex-end">Price: Free</p>
+        <p class="meta-line" style="justify-content:flex-end"><a href="tel:+918962702759" class="meta-link"><i class="fas fa-phone"></i> +91-8962702759</a></p>
+      </div>
+    </div>
+    <div class="masthead-rule-bottom"></div>
+
+    <!-- ── INTRODUCTION & SUMMARY ── -->
+    <div class="headline-section">
+      <div class="headline-kicker">INTRODUCTION &amp; SUMMARY &nbsp;·&nbsp; COMPUTER SCIENCE EDITION</div>
+      <h1 class="headline-name">Tanishq Girare</h1>
+      <div class="headline-deck">
+        <span class="typed-text" id="typedText"></span><span class="cursor-blink">|</span>
+      </div>
+      <div class="headline-rule"></div>
+
+      <div class="front-page-grid">
+        <div class="col-story col-story--main">
+          <p class="drop-cap">A passionate Computer Science student with a sharp focus on Data Structures &amp; Algorithms, Artificial Intelligence, and full-stack development. Tanishq bridges the gap between theoretical knowledge and real-world application — building scalable systems and impactful tech solutions.</p>
+          <p>With hands-on industrial training at VE Commercial Vehicles (Eicher) and advanced DSA training under the FLAMES '25 program, he brings both academic rigour and practical experience to every project he undertakes. Currently pursuing B.Tech CSE at Lovely Professional University, Phagwara.</p>
+          <div class="byline-strip">
+            <span>By <strong>Tanishq Girare</strong></span>
+            <span class="byline-sep">|</span>
+            <span>B.Tech CSE &nbsp;·&nbsp; LPU, Phagwara &nbsp;·&nbsp; CGPA: 7.00</span>
+          </div>
+          <div class="hero-btns">
+            <a href="#projects" class="btn btn-primary"><i class="fas fa-rocket"></i> View Projects</a>
+            <a href="loading/Tanishq_Final_Cv.docx" download="Tanishq_Girare_Resume.docx" class="btn btn-outline"><i class="fas fa-download"></i> Download Resume</a>
+          </div>
+        </div>
+
+        <div class="col-story col-story--sidebar">
+          <div class="sidebar-box">
+            <div class="sidebar-box-head">AT A GLANCE</div>
+            <div class="sidebar-stat-row">
+              <span class="s-num" data-target="3">0</span>
+              <span class="s-label">Projects Shipped</span>
+            </div>
+            <div class="sidebar-stat-row">
+              <span class="s-num" data-target="3">0</span>
+              <span class="s-label">Certifications</span>
+            </div>
+            <div class="sidebar-stat-row">
+              <span class="s-num" data-target="250">0</span>
+              <span class="s-label">HackerRank Points</span>
+            </div>
+            <div class="sidebar-stat-row">
+              <span class="s-num" data-target="700">0</span>
+              <span class="s-label">K+ AQI Records Processed</span>
+            </div>
+          </div>
+          <div class="sidebar-box" style="margin-top:16px">
+            <div class="sidebar-box-head">INSIDE THIS EDITION</div>
+            <ul class="toc-list">
+              <li><a href="#about"><span class="toc-dot">·</span> About Me</a></li>
+              <li><a href="#skills"><span class="toc-dot">·</span> Skills &amp; Technologies</a></li>
+              <li><a href="#projects"><span class="toc-dot">·</span> Projects</a></li>
+              <li><a href="#certifications"><span class="toc-dot">·</span> Certifications &amp; Courses</a></li>
+              <li><a href="#training"><span class="toc-dot">·</span> Experience &amp; Internships</a></li>
+              <li><a href="#cp"><span class="toc-dot">·</span> Competitive Programming</a></li>
+              <li><a href="#academics"><span class="toc-dot">·</span> Education</a></li>
+              <li><a href="#contact"><span class="toc-dot">·</span> Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-rule"></div>
+  </header>
+
+  <!-- ═══ STICKY NAV ═══ -->
+  <nav class="navbar" id="navbar">
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero">Intro</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#training">Experience</a></li>
+      <li><a href="#cp">CP</a></li>
+      <li><a href="#academics">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ═══ ABOUT ME ═══ -->
+  <section class="np-section" id="about">
+    <div class="np-container">
+      <div class="np-section-head">
+        <div class="np-section-rule-top"></div>
+        <div class="np-section-label">SECTION A &nbsp;·&nbsp; ABOUT ME</div>
+        <h2 class="np-section-title">About The Developer</h2>
+        <div class="np-section-rule-bottom"></div>
+      </div>
+      <div class="about-cols reveal">
+        <div class="about-avatar-col">
+          <div class="avatar-box"><div class="avatar-initials">TG</div></div>
+          <div class="avatar-caption">Tanishq Girare<br/><em>B.Tech CSE · LPU</em></div>
+          <div class="about-stat-block">
+            <div class="about-stat"><span class="stat-num" data-target="3">0</span>+ Projects</div>
+            <div class="about-stat"><span class="stat-num" data-target="3">0</span>+ Certs</div>
+            <div class="about-stat"><span class="stat-num" data-target="250">0</span>+ HR Pts</div>
+          </div>
+        </div>
+        <div class="about-body-col">
+          <p class="drop-cap">Tanishq is a passionate Computer Science student focused on <strong>Data Structures &amp; Algorithms</strong>, <strong>Artificial Intelligence</strong>, and <strong>full-stack development</strong>. He enjoys solving complex problems, building scalable systems, and creating impactful tech solutions.</p>
+          <p>With hands-on experience in machine learning, web development, and industrial training at VE Commercial Vehicles (Eicher), Tanishq bridges the gap between theoretical knowledge and real-world application. He's driven by curiosity and a relentless desire to build things that matter.</p>
+          <div class="about-tags">
+            <span>Problem Solving</span><span>Team Leadership</span><span>Adaptability</span><span>Team Work</span><span>AI Explorer</span><span>DSA Enthusiast</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SKILLS & TECHNOLOGIES ═══ -->
+  <section class="np-section np-section-alt" id="skills">
+    <div class="np-container">
+      <div class="np-section-head">
+        <div class="np-section-rule-top"></div>
+        <div class="np-section-label">SECTION B &nbsp;·&nbsp; SKILLS &amp; TECHNOLOGIES</div>
+        <h2 class="np-section-title">Skills &amp; Technologies</h2>
+        <div class="np-section-rule-bottom"></div>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-col reveal">
+          <div class="skill-col-head"><i class="fas fa-code"></i> Languages</div>
+          <div class="skill-chips">
+            <span><i class="fab fa-java"></i> Java</span>
+            <span><i class="fab fa-python"></i> Python</span>
+            <span><i class="fab fa-js"></i> JavaScript</span>
+          </div>
+        </div>
+        <div class="skill-col reveal">
+          <div class="skill-col-head"><i class="fas fa-globe"></i> Web Technologies</div>
+          <div class="skill-chips">
+            <span><i class="fab fa-html5"></i> HTML</span>
+            <span><i class="fab fa-css3-alt"></i> CSS</span>
+            <span>Tailwind</span>
+            <span><i class="fab fa-node-js"></i> Node.js</span>
+            <span><i class="fab fa-react"></i> React</span>
+          </div>
+        </div>
+        <div class="skill-col reveal">
+          <div class="skill
+-col-head"><i class="fas fa-database"></i> Databases</div>
+          <div class="skill-chips">
+            <span>MongoDB</span><span>MySQL</span>
+          </div>
+        </div>
+        <div class="skill-col reveal">
+          <div class="skill-col-head"><i class="fas fa-chart-bar"></i> Data Analysis &amp; Visualization</div>
+          <div class="skill-chips">
+            <span>NumPy</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span><span>scikit-learn</span>
+          </div>
+        </div>
+        <div class="skill-col reveal">
+          <div class="skill-col-head"><i class="fas fa-tools"></i> Tools / Platform</div>
+          <div class="skill-chips">
+            <span><i class="fab fa-git-alt"></i> Git</span>
+            <span><i class="fab fa-github"></i> GitHub</span>
+            <span>Excel</span>
+            <span>Power BI</span>
+            <span>Jupyter Lab</span>
+          </div>
+        </div>
+        <div class="skill-col reveal">
+          <div class="skill-col-head"><i class="fas fa-users"></i> Soft Skills</div>
+          <div class="skill-chips">
+            <span>Problem Solving</span><span>Team Leadership</span><span>Adaptability</span><span>Team Work</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PROJECTS ═══ -->
+  <section class="np-section" id="projects">
+    <div class="np-container">
+      <div class="np-section-head">
+        <div class="np-section-rule-top"></div>
+        <div class="np-section-label">SECTION C &nbsp;·&nbsp; PROJECTS</div>
+        <h2 class="np-section-title">Projects</h2>
+        <div class="np-section-rule-bottom"></div>
+      </div>
+      <div class="projects-grid">
+
+        <article class="project-article reveal">
+          <div class="project-kicker">WEB DEVELOPMENT &nbsp;·&nbsp; FEB 2026</div>
+          <h3 class="project-headline">Vite Code Editor</h3>
+          <div class="project-rule"></div>
+          <ul class="project-bullets">
+            <li>Developing a lightweight browser-based code editor using Vite for high-speed builds.</li>
+            <li>Implemented real-time code editing with instant preview to improve development experience.</li>
+            <li>Designed a clean and responsive user interface for smooth interaction across devices.</li>
+          </ul>
+          <div class="project-tech"><span>Vite</span><span>JavaScript</span><span>HTML</span><span>CSS</span></div>
+          <a href="https://github.com/tanishq077" target="_blank" class="project-link"><i class="fab fa-github"></i> View on GitHub →</a>
+        </article>
+
+        <article class="project-article reveal">
+          <div class="project-kicker">MACHINE LEARNING &nbsp;·&nbsp; DEC 2025</div>
+          <h3 class="project-headline">AQI Prediction — ML Project</h3>
+          <div class="project-rule"></div>
+          <ul class="project-bullets">
+            <li>Conducted EDA and preprocessing on a large-scale AQI dataset (700,000+ records) from data.gov.in, reducing to 500,000+ high-quality records.</li>
+            <li>Trained Random Forest and KNN models, achieving 77% accuracy in AQI prediction using city-wise and neighbouring city data.</li>
+            <li>Analyzed impact of individual pollutants on AQI and identified key contributing pollutants.</li>
+          </ul>
+          <div class="project-tech"><span>Python</span><span>NumPy</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span><span>ML Models</span></div>
+          <a href="https://github.com/tanishq077" target="_blank" class="project-link"><i class="fab fa-github"></i> View on GitHub →</a>
+        </article>
+
+        <article class="project-article reveal">
+          <div class="project-kicker">AI SYSTEM &nbsp;·&nbsp; JUL 2025</div>
+          <h3 class="project-headline">Exam Eval — AI Grader</h3>
+          <div class="project-rule"></div>
+          <ul class="project-bullets">
+            <li>Led a team to develop an AI-assisted descriptive answer evaluation system using the MERN stack.</li>
+            <li>Built responsive dashboards and evaluation screens using React and Tailwind CSS.</li>
+            <li>Integrated OpenAI and Gemini APIs to automate answer evaluation and feedback generation.</li>
+            <li>Reduced manual evaluation effort by approximately 60% through AI-driven automation.</li>
+          </ul>
+          <div class="project-tech"><span>HTML</span><span>CSS</span><span>Tailwind</span><span>JavaScript</span><span>MongoDB</span><span>Express</span><span>React.js</span><span>Node.js</span><span>OpenAI API</span><span>Gemini API</span></div>
+          <a href="https://github.com/tanishq077" target="_blank" class="project-link"><i class="fab fa-github"></i> View on GitHub →</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CERTIFICATIONS & COURSES ═══ -->
+  <section class="np-section np-section-alt" id="certifications">
+    <div class="np-container">
+      <div class="np-section-head">
+        <div class="np-section-rule-top"></div>
+        <div class="np-section-label">SECTION D &nbsp;·&nbsp; CERTIFICATIONS &amp; COURSES</div>
+        <h2 class="np-section-title">Certifications &amp; Courses</h2>
+        <div class="np-section-rule-bottom"></div>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card reveal" data-cert="Oracle – AI Foundations Associate" data-issuer="Oracle" data-date="Sep 2025" data-file="certs/oracle.pdf">
+          <div class="cert-kicker">ORACLE &nbsp;·&nbsp; SEP 2025</div>
+          <h4>AI Foundations Associate</h4>
+          <p class="cert-date"><i class="fas fa-calendar-alt"></i> Sep 2025</p>
+          <button class="btn-cert" onclick="openCertModal(this)">View Certificate <i class="fas fa-external-link-alt"></i></button>
+        </div>
+        <div class="cert-card reveal" data-cert="GenAI Powered Data Analytics" data-issuer="Forage" data-date="Jun 2025" data-file="certs/genai.pdf">
+          <div class="cert-kicker">FORAGE &nbsp;·&nbsp; JUN 2025</div>
+          <h4>GenAI Powered Data Analytics</h4>
+          <p class="cert-date"><i class="fas fa-calendar-alt"></i> Jun 2025</p>
+          <button class="btn-cert" onclick="openCertModal(this)">View Certificate <i class="fas fa-external-link-alt"></i></button>
+        </div>
+        <div class="cert-card reveal" data-cert="Problem Solving (Intermediate)" data-issuer="HackerRank" data-date="Feb 2026" data-file="certs/problemsolving.pdf">
+          <div class="cert-kicker">HACKERRANK &nbsp;·&nbsp; FEB 2026</div>
+          <h4>Problem Solving (Intermediate)</h4>
+          <p class="cert-date"><i class="fas fa-calendar-alt"></i> Feb 2026</p>
+          <button class="btn-cert" onclick="openCertModal(this)">View Certificate <i class="fas fa-external-link-alt"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ EXPERIENCE (INTERNSHIPS & WORK) ═══ -->
+  <section class="np-section" id="training">
+    <div class="np-container">
+      <div class="np-section-head">
+        <div class="np-section-rule-top"></div>
+        <div class="np-section-label">SECTION E &nbsp;·&nbsp; EXPERIENCE — INTERNSHIPS &amp; WORK</div>
+        <h2 class="np-section-title">Experience &amp; Internships</h2>
+        <div class="np-section-rule-bottom"></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-kicker">INDUSTRIAL TRAINING &nbsp;·&nbsp; SEP 2025</div>
+            <h3>Eicher (VE Commercial Vehicles Ltd.)</h3>
+            <p class="timeline-org">Industrial Training &nbsp;·&nbsp; Pithampur &nbsp;·&nbsp; 2 Months</p>
+            <ul>
+              <li>Completed 2-month industrial training at VE Commercial Vehicles, a joint venture of Volvo Group and Eicher Motors, Pithampur.</li>
+              <li>Worked on the project <strong>"Smart Sensor Deployment and Monitoring"</strong>, focusing on deployment strategy and monitoring mechanisms.</li>
+              <li>Successfully delivered the project under industry mentorship with positive performance evaluation.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ COMPETITIVE PROGRAMMING & HACKATHONS ═══ -->
+  <section class="np-section np-section-alt" id="cp">
+    <div class="np-container">
+      <div class="np-section-head">
+        <div class="np-section-rule-top"></div>
+        <div class="np-section-label">SECTION F &nbsp;·&nbsp; COMPETITIVE PROGRAMMING &amp; HACKATHONS</div>
+        <h2 class="np-section-title">Competitive Programming &amp; Achievements</h2>
+        <div class="np-section-rule-bottom"></div>
+      </div>
+      <div class="cp-grid">
+        <div class="cp-card reveal">
+          <div class="cp-kicker">HACKERRANK &nbsp;·&nbsp; FEB 2026</div>
+          <h3 class="cp-title">Java — Gold Level</h3>
+          <p class="cp-desc">Solved multiple algorithmic and programming challenges to reach Gold tier.</p>
+          <div class="cp-stat">250+ Points</div>
+          <div class="progress-bar-wrap"><div class="progress-bar" data-width="83"></div></div>
+          <div class="cp-badge">⭐⭐⭐⭐⭐ Gold Badge</div>
+        </div>
+        <div class="cp-card reveal">
+          <div class="cp-kicker">HACKERRANK &nbsp;·&nbsp; FEB 2026</div>
+          <h3 class="cp-title">Python — 4 Star Badge</h3>
+          <p class="cp-desc">Solved multiple programming and algorithmic challenges to earn 4-star proficiency in Python.</p>
+          <div class="cp-stat">4-Star Badge</div>
+          <div class="progress-bar-wrap"><div class="progress-bar" data-width="80"></div></div>
+          <div class="cp-badge">⭐⭐⭐⭐ 4-Star</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ EDUCATION ═══ -->
+  <section class="np-section" id="academics">
+    <div class="np-container">
+      <div class="np-section-head">
+        <div class="np-section-rule-top"></div>
+        <div class="np-section-label">SECTION G &nbsp;·&nbsp; EDUCATION</div>
+        <h2 class="np-section-title">Education</h2>
+        <div class="np-section-rule-bottom"></div>
+      </div>
+      <div class="academics-grid">
+        <div class="academic-card reveal">
+          <div class="academic-kicker">UNDERGRADUATE &nbsp;·&nbsp; AUG 2023 – PRESENT</div>
+          <h3 class="academic-degree">Bachelor of Technology — Computer Science &amp; Engineering</h3>
+          <p class="academic-inst"><i class="fas fa-university"></i> Lovely Professional University, Phagwara, Punjab</p>
+          <div class="academic-score-row">
+            <div class="academic-score">
+              <span class="score-num">7.00</span>
+              <span class="score-label">CGPA</span>
+            </div>
+            <div class="academic-score-bar-wrap">
+              <div class="academic-score-bar" data-width="70"></div>
+            </div>
+          </div>
+        </div>
+        <div class="academic-card reveal">
+          <div class="academic-kicker">HIGHER SECONDARY — CLASS XII &nbsp;·&nbsp; APR 2022 – MAR 2023</div>
+          <h3 class="academic-degree">Intermediate</h3>
+          <p class="academic-inst"><i class="fas fa-school"></i> Rajeshwar Higher Secondary School, Indore, Madhya Pradesh</p>
+          <div class="academic-score-row">
+            <div class="academic-score">
+              <span class="score-num">69<small>%</small></span>
+              <span class="score-label">Percentage</span>
+            </div>
+            <div class="academic-score-bar-wrap">
+              <div class="academic-score-bar" data-width="69"></div>
+            </div>
+          </div>
+        </div>
+        <div class="academic-card reveal">
+          <div class="academic-kicker">SECONDARY — CLASS X &nbsp;·&nbsp; APR 2020 – MAR 2021</div>
+          <h3 class="academic-degree">Matriculation</h3>
+          <p class="academic-inst"><i class="fas fa-school"></i> Rajeshwar Higher Secondary School, Indore, Madhya Pradesh</p>
+          <div class="academic-score-row">
+            <div class="academic-score">
+              <span class="score-num">72<small>%</small></span>
+              <span class="score-label">Percentage</span>
+            </div>
+            <div class="academic-score-bar-wrap">
+              <div class="academic-score-bar" data-width="72"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT SECTION ═══ -->
+  <section class="np-section np-section-alt" id="contact">
+    <div class="np-container">
+      <div class="np-section-head">
+        <div class="np-section-rule-top"></div>
+        <div class="np-section-label">SECTION H &nbsp;·&nbsp; CONTACT SECTION</div>
+        <h2 class="np-section-title">Get In Touch</h2>
+        <div class="np-section-rule-bottom"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p class="contact-intro">Always open to new opportunities, collaborations, or just a good tech conversation. Send a dispatch.</p>
+          <div class="contact-items">
+            <a href="mailto:tanishqgirare@gmail.com" class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div><p>Email</p><span>tanishqgirare@gmail.com</span></div>
+            </a>
+            <a href="tel:+918962702759" class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div><p>Phone</p><span>+91-8962702759</span></div>
+            </a>
+            <a href="https://github.com/tanishq077" target="_blank" class="contact-item">
+              <i class="fab fa-github"></i>
+              <div><p>GitHub</p><span>github.com/tanishq077</span></div>
+            </a>
+            <a href="https://www.linkedin.com/in/tanishq-girare/" target="_blank" class="contact-item">
+              <i class="fab fa-linkedin"></i>
+              <div><p>LinkedIn</p><span>linkedin.com/in/tanishq-girare</span></div>
+            </a>
+          </div>
+          <div style="margin-top:20px">
+            <a href="loading/Tanishq_Final_Cv.docx" download="Tanishq_Girare_Resume.docx" class="btn btn-primary"><i class="fas fa-download"></i> Download Resume (PDF)</a>
+          </div>
+        </div>
+        <div class="contact-form-col reveal">
+          <form class="contact-form" onsubmit="handleFormSubmit(event)">
+            <div class="form-group"><input type="text" placeholder="Your Name" required /></div>
+            <div class="form-group"><input type="email" placeholder="Your Email" required /></div>
+            <div class="form-group"><textarea rows="5" placeholder="Your Message" required></textarea></div>
+            <button type="submit" class="btn btn-primary full-width"><i class="fas fa-paper-plane"></i> Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="np-footer">
+    <div class="np-footer-rule"></div>
+    <div class="np-container">
+      <div class="np-footer-inner">
+        <span class="footer-brand">The Developer Times</span>
+        <span>Built by Tanishq Girare &nbsp;·&nbsp; © 2025 &nbsp;·&nbsp; All rights reserved</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+  <!-- Certificate Modal -->
+  <div class="modal-overlay" id="certModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeCertModal()"><i class="fas fa-times"></i></button>
+      <div class="modal-kicker">CERTIFICATE</div>
+      <h3 id="modalTitle"></h3>
+      <p id="modalIssuer"></p>
+      <p id="modalDate"></p>
+      <div class="modal-actions">
+        <a id="modalPdfLink" href="#" target="_blank" class="btn btn-primary"><i class="fas fa-file-pdf"></i> Open PDF</a>
+      </div>
+      <p class="modal-note">Upload your certificate PDF to the <code>certs/</code> folder with the matching filename.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
